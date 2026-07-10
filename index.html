@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Currículo - Ana Clara</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #eef3f8;
+        font-family:
+          Segoe UI,
+          Arial,
+          sans-serif;
+        color: #2b2b2b;
+        padding: 30px;
+      }
+      .cv {
+        max-width: 920px;
+        margin: auto;
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+      }
+      header {
+        background: #123a66;
+        color: #fff;
+        padding: 20px 30px;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 38px;
+      }
+      header p {
+        margin: 8px 0 18px;
+        color: #dbe8f7;
+      }
+      .contact {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+        font-size: 15px;
+      }
+      main {
+        padding: 35px 40px;
+      }
+      h2 {
+        color: #123a66;
+        border-bottom: 2px solid #d8e4f2;
+        padding-bottom: 6px;
+        margin-top: 28px;
+      }
+      .card {
+        background: #f7faff;
+        border-left: 5px solid #123a66;
+        padding: 18px;
+        border-radius: 10px;
+      }
+      .edu {
+        margin: 18px 0;
+      }
+      .edu strong {
+        font-size: 18px;
+        color: #123a66;
+      }
+      .cursando {
+        display: inline-block;
+        background: #e8f4ea;
+        color: #c3c539;
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        margin-top: 6px;
+      }
+      .concluido {
+        display: inline-block;
+        background: #e8f4ea;
+        color: #49c539;
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        margin-top: 6px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+      }
+      .section-card {
+        background: #f8fbff;
+        border: 1px solid #dbe7f2;
+        border-radius: 14px;
+        padding: 20px;
+      }
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .skill {
+        background: #123a66;
+        color: #fff;
+        padding: 10px 14px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 500;
+        box-shadow: 0 2px 6px rgba(18, 58, 102, 0.15);
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .tag {
+        padding: 10px 14px;
+        border-radius: 10px;
+        background: #fff;
+        border: 1px solid #cfdceb;
+        font-size: 14px;
+        font-weight: 500;
+      }
+      .lang {
+        margin-top: 10px;
+      }
+      .bar {
+        height: 12px;
+        background: #dde6f1;
+        border-radius: 20px;
+        overflow: hidden;
+        margin: 10px 0 6px;
+      }
+      .fill {
+        height: 100%;
+        width: 60%;
+        background: linear-gradient(90deg, #123a66, #2d6cb3);
+      }
+      .level {
+        font-size: 14px;
+        color: #555;
+      }
+      @media (max-width: 760px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        header,
+        main {
+          padding: 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cv">
+      <header>
+        <h1>Ana Clara Teixeira Pires</h1>
+        <p>Estudante • Em busca da primeira oportunidade profissional</p>
+        <div class="contact">
+          <span>📞 (17) 99120-9756</span>
+          <span>✉ anaclaratpires@gmail.com</span>
+          <span>
+            <a
+              href="https://www.linkedin.com/in/ana-clara-teixeira-pires-3b9a8a304/"
+              target="_blank"
+              style="color: #dbe8f7; text-decoration: none"
+              >🔗 Linkedin</a
+            ></span
+          >
+          <span>📍 Catanduva/SP</span>
+        </div>
+      </header>
+      
+      <main>
+        <h2>Perfil Profissional</h2>
+        <div class="card">
+          Estudante de <strong>Licenciatura em Química</strong> pelo Instituto Federal de São
+          Paulo (IFSP) e de <strong>Análise e Desenvolvimento de Sistemas</strong> pela
+          FAM – Faculdade de Americana, com formação técnica em
+          <strong>Desenvolvimento de Sistemas</strong> pela Etec Elias Nechar. Possuo perfil
+          organizado, responsável, facilidade para aprender e boa comunicação,
+          buscando constantemente novos conhecimentos e oportunidades para
+          contribuir com dedicação, trabalho em equipe e comprometimento.
+        </div>
+
+        <h2>Objetivo</h2>
+        <p>
+          Busco uma oportunidade para iniciar minha carreira profissional,
+          colocando em prática meus conhecimentos, desenvolvendo novas
+          habilidades e contribuindo com dedicação, responsabilidade e
+          comprometimento, sempre buscando crescimento profissional e
+          aprendizado contínuo.
+        </p>
+
+        <h2>Formação Acadêmica</h2>
+
+        <div class="edu">
+          <strong>FAM – Faculdade de Americana</strong><br />
+          Tecnólogo em Análise e Desenvolvimento de Sistemas<br />
+          <span class="cursando">Cursando</span>
+        </div>
+
+        <div class="edu">
+          <strong>Instituto Federal de São Paulo (IFSP)</strong><br />
+          Licenciatura em Química<br />
+          <span class="cursando">Cursando</span>
+        </div>
+
+        <div class="edu">
+          <strong>ETEC Elias Nechar</strong><br />
+          Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas<br />
+          Março/2022 – Dezembro/2024<br />
+          <span class="concluido">Concluído</span>
+        </div>
+
+        <div class="grid">
+          <div class="section-card">
+            <h2 style="margin-top: 0">Habilidades</h2>
+            <div class="skills">
+              <span class="skill"> Comunicação</span>
+              <span class="skill"> Trabalho em equipe</span>
+              <span class="skill"> Organização</span>
+              <span class="skill"> Responsabilidade</span>
+              <span class="skill"> Proatividade</span>
+              <span class="skill"> Adaptabilidade</span>
+              <span class="skill"> Aprendizado rápido</span>
+              <span class="skill"> Comprometimento</span>
+            </div>
+          </div>
+
+          <div class="section-card">
+            <h2 style="margin-top: 0">Conhecimentos</h2>
+            <div class="tags">
+              <span class="tag">Pacote Office</span>
+              <span class="tag">Internet e Ferramentas Digitais</span>
+              <span class="tag">Windows</span>
+              <span class="tag">Lógica de Programação (básico)</span>
+              <span class="tag">HTML </span>
+              <span class="tag">Banco de Dados (básico)</span>
+            </div>
+
+            <h2>Idiomas</h2>
+            <div class="lang">
+              <strong>Inglês</strong>
+              <div class="bar"><div class="fill"></div></div>
+              <div class="level">B2 • Intermediário</div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
